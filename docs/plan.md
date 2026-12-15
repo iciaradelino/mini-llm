@@ -5,8 +5,8 @@ deliverables before **Session 29**.
 
 ## Phase 0 — Organize
 - [x] 1. Split roles (`docs/roles.md`)
-- [ ] 2. Ask the instructor the three questions (`docs/roles.md`; Q2 answered by the assignment brief)
-- [x] 3. Create the repository skeleton; record cluster facts in `env/cluster.md` (partitions and GPU models recorded; per-node details still TODO)
+- [x] 2. Instructor questions settled (`docs/roles.md`: route matches the brief, no account needed, GPU work bundled)
+- [x] 3. Create the repository skeleton; record cluster facts in `env/cluster.md` (partitions, GPU models and inter-node network recorded; per-user QoS limits still TODO)
 
 ## Phase 1 — Data and code (CPU only)
 - [x] 4. Corpus script: download, strip Gutenberg headers/licence, hold out 1–2 works (cpu partition) — jobs 25843, 26989, 27918; expanded to 81 works (69 train, 12 val) in job 28436
@@ -32,7 +32,7 @@ deliverables before **Session 29**.
 
 ## Phase 5 — Final model and analysis
 - [ ] 13. Long run (1–3 h) with best config; samples from "En un lugar de la Mancha" — checkpoints (`--save_checkpoint`) and `src/sample.py` ready
-- [x] 14. Analysis script: medians, speedup, efficiency, all plots — `src/summarize_results.py` → `results/summary.md`, `results/plots/`
+- [x] 14. Analysis script: medians, speedup, efficiency, all plots — `src/summarize_results.py` → `results/summary.md`, `results/plots/` (jobs A–E and opt 32275; `gpu_scaling_comm.png` splits the step into compute and exposed communication)
 
 ## Phase 6 — Deliverables (before Session 29)
 - [ ] 15. Technical report (5–7 pages, nine sections, technology matrix)
