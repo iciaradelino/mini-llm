@@ -1,0 +1,502 @@
+=== [SAMPLE] final_steps50 ===
+[INFO] checkpoint step 50, val loss 6.532 | temperature 0.8 | top_k 200 | seed 1337
+
+---------------- sample 1 ----------------
+En un lugar de la Mancha, que se
+ Y la
+_ _( un La 
+
+
+  que el
+c se a tiempo 
+
+  
+  ¿  
+   ¿ La
+  
+una.
+ Que sin la?
+
+;
+ 
+
+
+
+ ,
+ ¿
+
+   su 
+la de la
+
+p
+  
+
+  El ha un».
+ado,  Que más D,
+     pore, ¡ C
+
+
+ 
+ que.
+
+en había me no
+
+
+
+---------------- sample 2 ----------------
+En un lugar de la Mancha
+con mi p, que me el la « la El
+
+los en la
+la, que la--    ¿su o, y las
+
+
+in 
+   se
+ 
+
+
+
+ ,
+ 
+ 
+ ;
+ 
+ .
+aba
+  De   ¿
+  tan usted no.
+ lo
+ !
+  sus el un No  De 
+  
+ 
+ 
+  en elé  hay.
+
+ 
+ 
+       lo
+ 
+
+
+ y ¡
+[INFO] checkpoint step 50, val loss 6.532 | temperature 0.8 | top_k 200 | seed 1337
+
+---------------- sample 1 ----------------
+La noche era, que se
+ Y la
+  _( -- 
+
+
+  que
+
+c se ago 
+
+  
+  ¿  
+
+  ¿ La
+  
+.
+  Que sin la?
+.
+  
+
+
+
+ ,
+ ¿
+
+   su
+  á de la
+
+p
+ 
+ 
+  El ha un».
+ado,  Que más D
+ ?
+   pore, ¡ C
+
+
+ 
+ que.
+
+en había me no
+
+
+
+---------------- sample 2 ----------------
+La noche era
+con mi   
+E des  El 
+ 
+L
+  Quede
+--  .
+    Que
+
+
+in 
+  ce
+ O
+
+
+ ,
+ 
+ 
+ ;
+ .
+.
+aba
+  De   ¿
+  tan. no.
+ lo
+ !
+ 
+  un No  De        
+ 
+ 
+  en elé  hay.
+
+ 
+ 
+       lo
+ 
+
+
+ y ¡
+[INFO] checkpoint step 50, val loss 6.532 | temperature 0.8 | top_k 200 | seed 1337
+
+---------------- sample 1 ----------------
+—¿Qué quiere usted? —dijo sus le
+
+ Y 
+  _( -- 
+
+
+  que
+
+c se ago 
+
+  
+  ¿  
+ 
+ ¿ La
+  
+.
+  Que sin la?
+.
+  
+
+
+
+ ,
+ ¿
+
+  del su
+  á de la
+
+p
+ 
+ 
+  El ha un».
+ado,  Que más D
+ ?
+   pore, ¡ C
+
+
+ 
+ que.
+
+en había me no
+
+
+
+---------------- sample 2 ----------------
+—¿Qué quiere usted? —dijo
+con mi p,
+
+
+Yora  El
+
+los en la
+
+
+de la--  su.
+   Que
+
+
+in 
+ ?
+
+ 
+
+
+
+ ,
+
+
+ 
+ ;
+ 
+ .
+aba
+  De   ¿
+  tan usted no.
+ lo
+ !
+ 
+  un No  De.
+  
+ 
+ 
+  en elé  hay.
+
+ 
+ 
+       lo
+
+
+
+
+ y ¡
+=== [SAMPLE] final_steps500 ===
+[INFO] checkpoint step 500, val loss 4.925 | temperature 0.8 | top_k 200 | seed 1337
+
+---------------- sample 1 ----------------
+En un lugar de la Mancha, que se par, cuyolos de los
+encias, que le hacía que ella le pusieron vueltas a todos los
+compidos. Pero ¿Pues qué era que se le importa usted, no
+una cantidad de servir de la tierra?
+
+--¡Ay!
+
+--Sí, no sé qué es de la mañana, que yo de la curada,
+habla y a usted. Ella no es esta obra, sino que lo mismo, tú, que
+y se lo que no por lo dice, ¿no es mucho, después de mí?
+
+--Si estás
+
+---------------- sample 2 ----------------
+En un lugar de la Mancha, y mi alma,
+    Y de mi alma de mi vida bien tal Juan
+    Que se puso.
+    Que en casa, Señor,
+    De veces habidas del suelo,
+    Si era el amor del señor,
+    No son sus ardia que sus ojos.
+
+DUQUE.
+
+    ¿quién te comen no hay verdad lo que hay?
+    Muchos de mi vida y os digo.
+    En su amor; en en el alma,
+    Evalosutéis, cuando lo que en vez
+    Esy con
+[INFO] checkpoint step 500, val loss 4.925 | temperature 0.8 | top_k 200 | seed 1337
+
+---------------- sample 1 ----------------
+La noche era, que se paró de Tuscó un tiempo:
+
+Las calles que había sabido, se agotía en sus padres y dijo que la
+descobestiledo y de la señorita.
+
+«Mi mal?
+
+--No hay que yo, no es, no sé qué es de la mañana, que yo de la
+porque se le ha de nuestra cosa de esta idea.
+
+La tía esta mujer más corración, y que le había muerto por esto, por lo
+después de una cosa de la boca; la tierra había formaban con el
+
+---------------- sample 2 ----------------
+La noche era
+con mi esposa, que me habisterado de mi vida bien tal Juan
+la casa del corazón.
+
+--¿He yo, Señor, basta?
+
+--¡Cuera de la
+--Oñito!--decía--. Purré con el más;
+
+--Muchos:
+
+--La señorita--, ¿quién te comen no hay verdad lo
+lo?
+--Sí, un hijo.
+
+--Prá que me ha leído el día en el alma, y tu señora, que yo sé qué med lo
+desmidez.
+
+--
+[INFO] checkpoint step 500, val loss 4.925 | temperature 0.8 | top_k 200 | seed 1337
+
+---------------- sample 1 ----------------
+—¿Qué quiere usted? —dijo don Fermín....
+—Ya dijo a esa mía, pero lo que le hacía que ella le
+de a todos; pero como a perder su señor de la de pronto
+acaso.
+
+«¿Y a su amigo?
+
+—Nada, que estaba imposible.
+
+—Sí, no sé qué es Sancho, su madre, yo de la más con más, y si no
+del Sancho, sino a esta obra, sino que lo mismo, tú, que le había muerto.
+
+— Si esto, ¿Qué es mucho, después de mí?
+
+— Sí,
+
+---------------- sample 2 ----------------
+—¿Qué quiere usted? —dijo a la ley:
+— No te de mi alma... ¿no me hará?
+
+—Sí, ¿quién hay que él es claro? ¿Mas ha de buen secreto?
+
+—
+—ORISTINA
+
+— Peces que es el más;
+
+— Mira.
+
+— No estoy, señor —respondió don Quijote—; no.
+
+—No, amigo —respondió vuestra merced —dijo yo.
+
+— Puesquiera —respondió don Quijote en el alma, y tu señora, que yo sé
+porque cuando lo son en vez que es esto—, con
+=== [SAMPLE] final_steps3000 ===
+[INFO] checkpoint step 3000, val loss 4.033 | temperature 0.8 | top_k 200 | seed 1337
+
+---------------- sample 1 ----------------
+En un lugar de la Mancha, que ya no puedo
+conocer por un tiempo:
+
+Las calles que me han hecho se atuve
+Entuvieron a mi señora la de mis
+Puenta y de mis ojos.
+
+En el fondo del árbol, un soplo de rosa,
+La cruz, en la voz baja de la rosa,
+Con las voces de tus ojos tembllaron:
+
+                              CAPÍTULO VIII
+
+    Las alas del alma cerró,
+            La boca por la niña,
+            La de una fuente
+        Donde la noche la había salvado
+       
+
+---------------- sample 2 ----------------
+En un lugar de la Mancha
+
+      Semejante de una de las mujeres
+    de la tal torre a la noche
+    de la señora.
+      Y más llena de esperanza
+    habidas del bien de Calatrava
+    del río, del siglo
+
+      de las ferrotas.
+
+      ¡La santa triste!
+    (_Saca por la selva el Alharo_)
+
+      De la hermosa atada
+    La leónca en el alma,
+    Erbiélica o sedrosa
+    Aláhame la estrella
+[INFO] checkpoint step 3000, val loss 4.033 | temperature 0.8 | top_k 200 | seed 1337
+
+---------------- sample 1 ----------------
+La noche era, que ya no se
+conocía en un tiempo: «Ibrose usted--se dijo a su madre--, si será
+un año de guerra». Mucho se perdieron las cosas. El que se llama
+«la Regenta» era como un señor chico.
+
+--Sí, no sé qué?--dijo la Regenta con un gesto de la nariz con
+perfuriosa y más anendo, que parecía haber hecho él otras cosas más
+diferentes que lo que se lo oyera. «No, no da nada, no tiene que
+enviar esto con el
+
+---------------- sample 2 ----------------
+La noche era
+con mi alma, y me retiró en mi vida, al lado de la mañana, le
+parecía. Después de haber pegado aquella noche llena de esperanza, y
+se habló de la buena patente de mis dos años, y me dijo con
+aquel placer, que me pareció que me hubiera prestado tantos
+afijos, tan grandes recuerdos. Nada lo he leído, y con sus buenos
+puestas y sus pasiones, no habían hecho nunca más que en él.
+No hay más que la tierra que el cielo, cuando no son sino
+incendidos, se
+[INFO] checkpoint step 3000, val loss 4.033 | temperature 0.8 | top_k 200 | seed 1337
+
+---------------- sample 1 ----------------
+—¿Qué quiere usted? —dijo don Alejandro—, y de aquí no lo creo,
+señor don Baltasar, que ya le hago yo a usted, porque yo he dicho que
+no soy muy mal que perdona.
+
+—¡Pobre hombre! ¡Ay de mí, padre, qué mala señora!
+
+—¡Sí, no sé yo!
+
+—Sí, sí, pero más...
+
+—¿Y por qué?
+
+—El otro de aquella estatua más cordial, que no hay sino por ahí... ¡Era
+un hombre! ¿Qué le tiene usted pensado?
+
+—Si lo
+
+---------------- sample 2 ----------------
+—¿Qué quiere usted? —dijo doña Lupe con voz baja—: el de mi
+señor, de usted tal novela... y el que me quiere a usted.
+
+—Cieta ha de ser —le preguntó don Alejandro—, y la que usted me ha
+de decir que no me ha de hacer nada.
+
+—No, no, señor don Andrés—respondió el doctor.
+
+—¡No! ¿No puede vuestra merced dar la gana?
+
+—Y don Elías le diré que en el alma de mi padre está en tierra.
+
+—¡La oda!
+
+—Pues yo no
+=== [SAMPLE] final_steps3000, greedy ===
+[INFO] checkpoint step 3000, val loss 4.033 | temperature 0.0 | top_k 200 | seed 1337
+
+---------------- sample 1 ----------------
+En un lugar de la Mancha,
+  Que en el mundo se ha de dar
+  El que se ha de hacer,
+  Y que no ha de ser
+  La que ha de ser, y que es
+  La que se ha de hacer.
+
+_Fabr._
+
+  ¿Qué es esto?
+
+_Fabr._
+
+              ¿Qué es esto?
+
+_Fabr._
+
+  ¿Qué es esto?
+
+_Fabr._
+
+              ¿Qué es esto?
+
+_Fabr._
+
+  ¿Qué
