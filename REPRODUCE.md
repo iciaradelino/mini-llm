@@ -17,8 +17,9 @@ cd mini-llm
 ```
 
 All commands assume you stay in the repository root. `slurm/logs/` already exists
-in the clone; Slurm writes every log there. The exact commit used for the results
-in the report will be tagged and recorded here at the end of the project.
+in the clone; Slurm writes every log there. The results in the report come from the tag
+`v1.0-final` (`git checkout v1.0-final`), which marks the last commit of the project:
+the code, `results/`, the job logs and the final report, scale-up plan and slides in `docs/`.
 
 ### Software
 
