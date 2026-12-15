@@ -14,13 +14,11 @@ Everyone helps with the analysis, report and slides at the end.
 
 ## Questions for the instructor
 
-1. Is the route approved: PyTorch + CUDA, PyTorch DDP, with the CPU/OpenMP
-   comparison as the additional experiment?
-2. Should we use the `gpu-prior+` account?
-3. How are groups expected to cope with the GPU queue?
+These were prepared at the start of the project. No direct answer from the
+instructor is recorded; the table records how each one was settled.
 
-| Question | Answer | Date |
-|----------|--------|------|
-| 1        |        |      |
-| 2        |        |      |
-| 3        |        |      |
+| Question | How it was settled |
+|----------|--------------------|
+| 1. Is the route approved: PyTorch + CUDA, PyTorch DDP, with the CPU/OpenMP comparison as the additional experiment? | It matches the brief: §2 lists PyTorch / Distributed Data Parallel as a framework and gives "PyTorch + CUDA, compare against a CPU/OpenMP version" as its own example. Submitted in the Part 1 proposal. |
+| 2. Should we use the `gpu-prior+` account? | No: the brief (§7) says no account or QoS needs to be set. No script sets `--account` or `--qos` (`env/cluster.md`). |
+| 3. How are groups expected to cope with the GPU queue? | GPU work was bundled into few jobs (A–E, opt), and pending queue states were saved as evidence (`slurm/logs/queue_*.txt`). Every planned GPU job was eventually scheduled. |
