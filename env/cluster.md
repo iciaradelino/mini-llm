@@ -22,17 +22,24 @@ All three partitions list the same three nodes (see "Raw output", `sinfo`).
 |---------|-------------------------------------------------|-----------|-------------|-----------|-------------------------------------------------------------------|-----------------|--------------------------------------------------------------------|
 | haskell | NVIDIA RTX 6000 Ada (Ada Lovelace, 2022, sm_89) | 2         | 48 GB each  | 512       | ~397 GiB (the maintenance notice says 471 GB: both figures noted) | `rtx6000ada`    | PCIe, no NVLink (~26 GB/s direct PCIe per the notice)              |
 | julia   | NVIDIA RTX PRO 6000 Blackwell* (2025, sm_120)   | 1         | 96 GB*      | 512       | ~503 GiB                                                          | `rtx6000bb`     | single GPU                                                         |
-| fortran | NVIDIA RTX PRO 6000 Blackwell* (2025)           | 2         | 96 GB each* | 512       | ~738 GiB (Slurm `RealMemory=756000` MiB)                          | `rtx6000bb`     | **TODO** (PCIe or NVLink; topology command failed, see Raw output) |
+| fortran | NVIDIA RTX PRO 6000 Blackwell Server Edition (2025), confirmed by `nvidia-smi` in job 37281 | 2         | 96 GB each (97,887 MiB) | 512       | ~738 GiB (Slurm `RealMemory=756000` MiB)                          | `rtx6000bb`     | not measured (topology command failed, see Raw output); the project uses one GPU per node on fortran |
 
 \* Slurm labels the type `rtx6000bb`. GPU models for haskell and julia are also in the
 help text of the `pytorch/2.8.0` module (see "Raw output"); fortran's model comes from
-the team's cluster data and is not in that help text. Confirm every model with the `nvidia-smi`
-output at the top of the GPU job logs (`slurm/logs/job_A_*.out`, Job B for julia, Job D for fortran).
+the team's cluster data and is not in that help text. All three models are confirmed by the
+`nvidia-smi` output at the top of the GPU job logs: haskell in job 32017 (Job A), julia in job
+32366 (Job B), fortran in job 37281 (Job D).
 
 Intra-node GPU link (NVLink / PCIe, from `nvidia-smi topo -m`): **haskell: `NODE` (PCIe path through PCIe host bridges within the same NUMA node; no NVLink).** Job C prints the matrix at the start of its log; paste the matrix into "Raw output" below.
 
-Inter-node network (fortran <-> julia, needed for Job D): **TODO**. Job D prints
-`ip -brief addr` and `ibstat` per node and a NCCL probe (the `NET/...` line says which one NCCL used).
+Inter-node network (fortran <-> julia, Job D, job 37281): **Ethernet only, no InfiniBand.**
+`ip -brief addr` shows only Ethernet devices (fortran: bridge `vmbr0` on `eno16905np1`;
+julia: `bond0` over `nic0` + `nic1`), both on 10.205.20.0/24 and the VLAN 10.205.10.0/24.
+NCCL found no network plugin (`libnccl-net.so`) and no IB device, and used
+`NET/Socket` (TCP) on both interfaces (`slurm/logs/job_D_37281_nccl_probe.log`).
+Link speed was not recorded. Measured effect: ~21–31 ms of exposed gradient
+communication per step, versus ~2.7 ms between the two GPUs inside haskell
+(`results/summary.md`, Jobs C and D).
 
 Missing node data: `scontrol show node fortran | grep -E "CPUTot|RealMemory|Gres"`.
 

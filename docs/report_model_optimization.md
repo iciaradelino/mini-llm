@@ -1,7 +1,7 @@
 # Model, training loop and optimization
 
 Draft of the report section "Model and optimization". Numbers come from
-`results/runs.csv` (job `opt`, Slurm job 28862); the full prediction, measurement
+`results/runs.csv` (job `opt`, Slurm job 32275, repetition on the current corpus); the full prediction, measurement
 and per-run table are in `docs/optimization.md`.
 
 ## 1. Model
@@ -63,27 +63,31 @@ cost.
 
 | | Baseline (median of 3) | `--compile` (median of 3) | Change |
 |---|---|---|---|
-| Step time | 80.53 ms | 79.93 ms | **-0.75 %** |
-| Throughput | 203 455 tokens/s | 204 989 tokens/s | +0.75 % |
+| Step time | 80.59 ms | 79.90 ms | **-0.86 %** |
+| Throughput | 203 299 tokens/s | 205 069 tokens/s | +0.87 % |
 | Peak GPU memory | 4580 MB | 4179 MB | -8.8 % |
-| `val_loss_500` | 4.9727 | 4.9724 | within 0.03 % |
-| Total run time | 43.7 s | 48.2 s | +4.5 s (+10 %) |
+| `val_loss_500` | 4.9265 | 4.9261 | within 0.03 % |
+| Total run time | 43.8 s | 48.5 s | +4.7 s (+11 %) |
 
-All six runs are valid under the 2 % rule.
+All six runs are valid under the 2 % rule. A first job (on an earlier, smaller
+corpus) gave the same picture: 0.75 % faster, same memory (`docs/optimization.md`).
+The table above is the repetition on the current corpus (job 32275).
 
-**The prediction was refuted.** The gain is 0.75 %, far below the 10-30 % predicted,
-and smaller than the spread between the three baseline runs (0.69 ms). The compiled
-runs were all slightly faster than all baseline runs and very consistent with each
-other, so a small real effect is likely, but it is not a useful speedup. The
+**The prediction was refuted.** The gain is 0.86 %, far below the 10-30 % predicted
+(the first job gave 0.75 %). The compiled runs were all slightly faster than all
+baseline runs and very consistent with each other, so a small real effect is likely,
+but it is not a useful speedup. The
 predictions on memory, correctness, which phase changes and the higher run time held.
-Compilation costs about 5 s per run; at 0.6 ms saved per step it would take roughly
-8000 steps to pay back.
+Compilation costs about 5 s per run; at 0.7 ms saved per step it would take roughly
+7000 steps to pay back.
 
-**Interpretation (not yet confirmed with the profiler).** A step performs roughly
-1.4 TFLOP in 78 ms, about 17 TFLOP/s in fp32. This suggests the step is dominated by
-the large matrix multiplications, which `torch.compile` does not speed up, while the
-small operations it fuses are a minor part of the step. The profiler output for the
-single-GPU job will show whether this is right.
+**Interpretation (confirmed with the profiler).** The profiler run of Job A shows that
+72 % of the GPU time of a step is matrix multiplication, 9 % attention and 19 % small
+operations (`docs/profiling.md`). `torch.compile` can only fuse the small operations,
+and even removing them completely would save less than 19 %. Each of them is already one
+efficient kernel, so the measured gain is below 1 %. The prediction of 10-30 % would
+have needed fusion to remove more than half of that time, and its upper end is more than
+all non-matmul time together (28 %).
 
 **Limits.** One GPU model, one job, three repeats, 500 steps. We did not test bf16,
 where matrix multiplications are faster and small operations weigh more, nor larger
