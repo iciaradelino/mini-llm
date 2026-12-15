@@ -1,0 +1,536 @@
+[INFO] checkpoint step 3000, val loss 4.033 | temperature 0.5 | top_k 40 | seed 7
+
+---------------- sample 1 ----------------
+—¿Qué quiere usted? —dijo el conde—, que no es
+que no me ha de ver en usted, y si no me lo ha de decir.
+
+—¿Qué? ¿Qué?
+
+—No, señor, no; pero no me ha de entender que no me ha de
+conducirle.
+
+—No, señor, y no puedo decir nada.
+
+—¿Qué es lo que es?
+
+—El conde de Lara no es nada.
+
+—¿Y qué?
+
+—Sí, sí.
+
+—¿Y qué?
+
+—Nada, más; pero la verdad.
+
+—¿Y ahora?
+
+—Y si no lo creo.
+
+—Sí, es cierto.
+
+—¿Y por
+
+---------------- sample 2 ----------------
+—¿Qué quiere usted? —dijo a don Pedro—. ¿Qué? ¿Por qué no?
+
+—Sí, señora —respondió el médico—, pero ha sido tan buena como
+un hombre.
+
+—No, señora —replicó don Quijote—, que se ha dado un papel de la
+señora Dulcinea, y que es por cierto, que ha de ser otra cosa.
+
+— No es eso —respondió Sancho—, sino que no hay más que decir que un
+hombre, que es un hombre, y que es muy buen hombre que no tiene
+mentimientos.
+
+— Así es —respondió don Quijote—, y, ¿qué es esto?
+
+— No hay hombre, señor —respondió Sancho— que no es de la que no hay
+más que
+
+---------------- sample 3 ----------------
+—¿Qué quiere usted? —dijo el conde—. ¿No es eso?
+
+—Nada, señor, que no es nada.
+
+—¡Santo Dios! ¡Pudiera usted!
+
+—Y yo—respondió don Quijote—. ¿Y qué es eso?
+
+—No, señora —respondió don Quijote—: ¿qué hay de aquí?
+
+—Pues no es eso —respondió don Quijote—, y no hay más que vernos
+que el que se llama.
+
+— ¿Por qué? —respondió el conde—, y, ¿cómo es lo que es?
+
+— No sé yo —respondió don Quijote—, pero no puedo decir, porque no es
+que no se haya en esta tierra.
+
+— ¡Y qué más —
+[INFO] checkpoint step 3000, val loss 4.033 | temperature 0.5 | top_k 40 | seed 7
+
+---------------- sample 1 ----------------
+La noche era una fuente,
+    La luz que se despierta,
+    Y á la luz de la luna
+    De los marinos, y en la noche
+    Y la luz del sol,
+    Que en el azul que del día
+    Y de las olas se enlume
+    Se desvanece el rumor
+    De una noche, de noche
+    Que en el fondo de la luz
+    De la noche se ve,
+    Y, en la noche
+    De la noche el día
+    De la noche el día
+    Que de la noche
+    Oyó de las tinieblas
+    De la mañana.
+
+      Y en el silencio
+    En que el día
+    De la noche,
+
+---------------- sample 2 ----------------
+La noche era
+  De la noche, y en el fondo
+  De las nubes, de las nubes,
+  En un jardin de nieve,
+  Y el sol se ha detenido,
+  Y á la luz de la luna
+  Temple de mi alma,
+  Y de la luna y de la aurora,
+  Que á la luz de la noche
+  Me viste el aire,
+  Y de las hojas de los cielos.
+  ¡Oh, cielos, que el cielo
+  De los cielos, de la muerte!
+  ¡Oh, cielos, que el cielo
+  De la tierra el cielo,
+  Que de las nubes de la luna
+  Se encierra el sol,
+
+---------------- sample 3 ----------------
+La noche era el día de la calle de Palatrava, y que era el
+demonio de la calle de Méjico.
+
+--No te lo digo--dijo Jacinta--, que no te lo tomes. No te
+conoces. No te lo digo.
+
+--No, no... no... no te lo digo...
+
+--Pero no me lo he hecho... No, no me lo he dicho... No sé.
+
+--Pues eso no se lo he dicho.
+
+--Pues sí que me ha dicho que es un billete de la noche. Yo me
+llevo a ver que me estoy muy bien.
+
+--Mejor era que no me lo he dicho, y lo que
+[INFO] checkpoint step 3000, val loss 4.033 | temperature 0.5 | top_k 40 | seed 7
+
+---------------- sample 1 ----------------
+En un lugar de la Mancha, que, con el
+efecto de la justicia, los de la Mancha, el de la Mancha, el
+marido del Marqués y don Quijote de la Mancha, la duquesa y el
+Pedro de la Mancha, que ya la había visto en la ciudad la Mancha,
+hallándose con don Quijote y no se le había visto en la Mancha, y, como
+el duque había vuelto a su estancia, que era el de la Mancha,
+que había sido el duque de la Mancha y el duque de los caballeros
+
+Donde se habían dejado de la venta, y en el de la duquesa se
+atraron en el castillo, y, por el cual, al cabo de la aldea,
+que había allí
+
+---------------- sample 2 ----------------
+En un lugar de la Mancha, y con todo eso,
+que yo no he de ser, que no he de hacer nada.
+
+--Decid, señor mío, que no es el caso que el señor don Quijote
+no se puede hablar de la señora Dulcinea del Toboso, que es mi
+historia de la Triste Figura, y que en el principio de la Mancha
+
+En el Caballero de la Mancha, a quien dice que el ama
+
+--Y ¿qué es lo que es la verdad?
+
+--No ha de ser —respondió Sancho—, sino que es la más alta
+que la que el bachiller dice, y no hay cosa alguna, sino que es
+que no se puede decir la verdad que no hay sino por la
+
+---------------- sample 3 ----------------
+En un lugar de la Mancha,
+    y de la libertad de la muerte,
+    que el Rey de la vida
+    ha de ser el que me ha dado.
+
+DUQUE.
+
+    ¿Qué es esto?
+
+DON JUAN.
+
+    ¿Es verdad que con eso
+    me ha de dar?
+
+DON JUAN.
+
+    ¿Con qué?
+
+DON JUAN.
+
+           Sí.
+
+BELTRÁN.
+
+    ¿Qué me parece?
+
+DON JUAN.
+
+    ¿Qué es esto?
+
+DON JUAN.
+
+    Ya lo que en el mundo
+    ha de servir, señor,
+    no es bien que sea
+    mi padre.
+
+DON JUAN.
+
+[INFO] checkpoint step 3000, val loss 4.033 | temperature 0.6 | top_k 40 | seed 7
+
+---------------- sample 1 ----------------
+—¿Qué quiere usted? —dijo el conde—, que no es posible que no
+es posible que el conde de Lara se le ha detenido para
+la reina del conde de Candespina.
+
+—El conde de Candespina —dijo el conde—, y que no había de ser
+posible que habéis oído a don Gómez de Lara volver a haceros
+con él, y no lo hubiera de ser más que él.
+
+—Por ese conde, señora —dijo el conde—, si es, es que, conde
+repintado de la reina.
+
+—Yo...
+
+—Nada, señora, señor conde, pero de Lara, a quien os puede ser
+incretamiento.
+
+—Conozco, conde, os lo diré, y
+
+---------------- sample 2 ----------------
+—¿Qué quiere usted? —dijo a don Pedro—. ¿Qué? ¿Por qué no?
+
+—Sí, señora —respondió el médico—, pero ha sido tan buena comodidad
+de una mujer que ha leído a usted.
+
+—Y si la señora doña Inés —replicó don Elías—, ¿qué es?
+
+—Y ¿qué es eso?
+
+—Algo es —respondió don Elías—, sino que es el de la calle de la
+Baula.
+
+—Pues bien, señor don Elías—respondió el Berrugo á este modo——y él
+respondió el Berrugo, sin esperarle de aquel punto y de otro modo,
+sin poder de saber si lo fuera de las tardes, y de no caer de
+otro modo,
+
+---------------- sample 3 ----------------
+—¿Qué quiere usted? —dijo el conde—. ¿No hay
+verdad, señora?
+
+—Sí, señor; si no, ¿qué será usted?
+
+—Sí, señor; que si usted lo ha dicho.
+
+—Pues yo no es muy poca cosa.
+
+—Yo no tengo más que decir a usted.
+
+—¡Qué! ¡Qué cosas se ha hecho!
+
+—¿Y qué?
+
+—Lo que me parece que es una cosa.
+
+—Si yo le he dicho, yo no se lo he dicho.
+
+—¿Y si lo hubiera de decir?
+
+—¡Oh, sí! ¿Qué?
+
+—Es verdad, que no es eso...
+
+—Pues no; pero, señor,
+[INFO] checkpoint step 3000, val loss 4.033 | temperature 0.6 | top_k 40 | seed 7
+
+---------------- sample 1 ----------------
+La noche era una fuente,
+    La que estaba en la luna,
+    Y á la luz de la luna
+    De los marinos, y en la noche
+    Y la luz del sol, del sol
+    En que había del día,
+    Y en la luz, en las aguas
+    En el mar, y en el suelo
+    Y en las aguas, en el viento
+    Que una nube de panza
+    Las aguas de la noche,
+    Y el ruido de las horas
+    Transala el viento.
+
+      Y el viento la luna
+    De la noche,
+    Y en el fondo de las nubes
+    Se hunde el viento
+    De la luna,
+
+
+---------------- sample 2 ----------------
+La noche era
+desesperada de la noche. Se había dormido en la estancia que iba a
+la calle.
+
+--Debe ir a la calle--dijo el joven, que había leído a su lado--.
+Me parece que la señora ha sido mi mujer. Yo había sido un joven
+opinosa, y yo no tengo más que eso. En cuanto a mí me he hablado, me
+atreveje, y me ha traído a esa casa.
+
+--Me lo he dicho.
+
+--No ha visto nada. La Marquesa es una casa. No hay más que un
+año.
+
+--Es una cosa muy grande.
+
+--Y no quiero que no se mete.
+
+El de
+
+---------------- sample 3 ----------------
+La noche era cuando el día en que estaba, cuando un día, y que
+concluía que su padre no se le había puesto en aquel lugar, y que los
+de la madre le había enseñado, le había de dar parte al gobierno de
+los presentes.
+
+En cuanto a don Quijote, don Quijote, se fue a la sazón Sancho, y,
+que en tanto que el día se había de hallar en la aldea a caballo, y
+aún no había visto en la venta, estando en ella la ciudad, y, en lo
+que él tenía muy satisfechos, y el cura se había de decir _la mujer
+don Quijote_, por la cual se había levantado a Sancho, y, en efecto,
+no
+[INFO] checkpoint step 3000, val loss 4.033 | temperature 0.6 | top_k 40 | seed 7
+
+---------------- sample 1 ----------------
+En un lugar de la Mancha, que, con el
+efecto de la justicia, los del pueblo, y los buenos, los de la
+albertad, y los de la tierra y el tiempo, y los caballeros del mundo; y
+los que a él no se les daban las aventuras de don Quijote, se fue
+a la ciudad donde se le había de dar en la venta; y, en llegando a las
+alcanas, se llegaron a la venta, y, a la de sus arazones, y a la
+punta de la ciudad, que habían oído de la venta, la vio en la de la
+noche, y, en esta que, en las de la venta, no había visto otra cosa,
+que la habían
+
+---------------- sample 2 ----------------
+En un lugar de la Mancha, y con todo el mundo
+que yo quiero dar lugar a las que yo he dicho, que no lo he contado.
+
+— No has de hacer —dijo don Quijote—; que a este buen tiempo he de hablar de
+las armas de mi amo; que yo no veo con las razones que me ha dicho, sino
+adelante a mí, y no he de llegar a decirte que no me he dicho, sino que
+de lo que yo pienso.
+
+— Yo no creo —respondió Sancho—, sino que lo sé.
+
+— Así es —replicó don Quijote—, y, para el momento que tengo de decir,
+como soy un loco de mis pensamientos, no me he de hablarte de mí; pero,
+
+---------------- sample 3 ----------------
+En un lugar de la Mancha, de quien en la corte
+estaba un hombre que le había dado el rey don Quijote en el
+Quijote de la Mancha, de quien su ama decía que lo que le había
+dignado, y que no le había visto en el mundo, en el cual, como los
+gestotes de la Mancha, como se había de dar en la Mancha, que en él no
+habían tenido, no se había de parar a su amo. Por eso, no se acordó de
+que había sido de la ciudad de la Mancha, que era el de la Mancha, de
+quien el bachiller don Quijote estaba en el camino que, por el cual,
+que, sin duda, ni menos, le había visto, por más señas
+[INFO] checkpoint step 3000, val loss 4.033 | temperature 0.7 | top_k 40 | seed 7
+
+---------------- sample 1 ----------------
+—¿Qué quiere usted? —dijo el conde—, que me ha de ser
+la que usted no lo ha hecho.
+
+—Y si es tan grande, señora —dijo don Gómez—, ¿qué va usted?
+
+—No; pero sé que no había de ser —respondió don Gómez—, la que,
+para que no se acuerda usted de él, sería capaz de llegar a su casa,
+y si es que no es una cosa.
+
+—No, señor —dijo don Gómez—; pero él no es nada menos a la señora una
+inmediata, que yo no puede más de lo que me ha de hacer.
+
+—Pues, señor —respondió Sancho—, no sé cómo se ha llamado don Gómez.
+
+— Eso es —
+
+---------------- sample 2 ----------------
+—¿Qué quiere usted? —dijo a don Pedro—. ¿Qué? ¿Por qué no?
+
+—Sí, señora —respondió el médico—, pero ha sido tan buena comodidad
+de una mujer que ha leído a usted.
+
+—Y si la señora doña Inés —replicó don Elías—, no la he querido
+saber que no ha de ser otra cosa.
+
+—No es eso —respondió don Elías—que es el de la calle de la
+Baula. Y ¿qué es lo que más se nos ha hecho?
+
+—¡Pues por ahora!—exclamó él mirando el Berrugo, sintiendo con
+el tono y desventurado de la cara el paje, un poco de más alláillo que
+sucedía.
+
+—¿El conde
+
+---------------- sample 3 ----------------
+—¿Qué quiere usted? —dijo el conde—. ¿No hay peligro?
+
+—¡Qué cosas!
+
+—¿Qué cosas hay por mí? ¿Qué?
+
+—Sí, señor.
+
+—Y yo—respondió don Pedro—, y yo creo que hay en eso de ser
+hombre del conde de Candespina.
+
+—Acabamos, pues...
+
+—Nada, señor, en todo, el conde de Lara, ni en eso
+sabemos.
+
+—¿Y quién es, don Gómez?
+
+—Pudiera ser que se ha dicho, señora.
+
+—Sí, señor, en más de lo que ha salido de la reina de Lara.
+
+—Y en esta parte.
+
+—Nada más, señor —
+[INFO] checkpoint step 3000, val loss 4.033 | temperature 0.7 | top_k 40 | seed 7
+
+---------------- sample 1 ----------------
+La noche era una fuente,
+  La que estaba en la luna,
+  Seguras la noche,
+  En la calle, del monte,
+  Que á la puerta la luz
+  De ella, y que la muerte
+  Abre la muerte; y la luz,
+  Y la luna se envía,
+  Olvile de noche,
+  Y así, ¡qué luz, qué triste
+  En tu soledad!
+
+_Ast._
+
+  La luz me mata.
+
+_Rold._
+
+               ¿Qué más?
+
+_Arag._
+
+  ¿Quién, que esta es la estrella?
+
+_Rold._
+
+  ¡Fuego tan bien,
+
+---------------- sample 2 ----------------
+La noche era a un convento.
+
+--Yo no quiero... ¿me parece que no se ha de ocurrir lo que dices?
+
+--Pues no, no. Yo no sé cómo me lo he dicho.
+
+Y se lavó un momento de la puerta de mi cuarto, con las manos trémulas
+en la otra, en el hombro del tringo.
+
+--Pues bien--dijo la señora, que no era nada, pero no me
+apasó al oírle.
+
+--Claro... pero que me digo...
+
+--Sí, pero no quiero verte...
+
+--No, no, no... no te lo digas más...
+
+--Pero... no puedo morir...
+
+--
+
+---------------- sample 3 ----------------
+La noche era cuando el día en que estaba, cuando un día en que
+estaba el día de la casa, por la mañana, me lo figuró que yo quería
+dignarla y lo que él sabía.
+
+--Sí, no hay duda--dijo la esposa de su padre, con
+fresca de su marido,--por la que me gusta a mí, que me ha puesto el
+pendito de su casa, a que me da la boca sobre la mano, y que me
+hace el dinero para que me le dé el padre, porque no lo sea para que
+se lo tiene bien, y que no puede que se vaya a la cara, que se
+conce a mi padre.
+
+--Que lo que
+[INFO] checkpoint step 3000, val loss 4.033 | temperature 0.7 | top_k 40 | seed 7
+
+---------------- sample 1 ----------------
+En un lugar de la Mancha, que, con más facilidad los que
+la hacían, los habían de volver a la venta, y de los que los caballeros
+había visto en la venta; y, sin saber por qué, se les había visto, que había
+enseñado a don Quijote la princesa, y las aventuras que se podían en el
+que, puesto que en el de los otros, él no podía dar más que el
+modo que don Quijote no podía, ni si no, por la mitad de la venta,
+respondió a Sancho:
+
+— No quiero que yo no me oiga en la hora —respondió Sancho—, sino que si
+no lo soy, como yo pienso, que no me vea que es la del Toboso
+que la tengo
+
+---------------- sample 2 ----------------
+En un lugar de la Mancha, y con todo el día
+que yo se me ha dado, que no se ha de ponerle en la venta.
+
+— No has de hacer —dijo don Quijote—; que a este buen tiempo he de hablar de
+las armas de mi amo; que mi señor, con esta misma razón, me ha de
+recarecer a mí; y no he de llegar a decirte que yo me dejaré de estar
+en el lugar que yo me he tratado.
+
+— No sé, Sancho —dijo don Quijote— que me ha de hacer el mundo, sin que
+hay para qué he de quitarte de aquel punto.
+
+Y, con esto, le dijo:
+
+— «Pues, señor caballero,
+
+---------------- sample 3 ----------------
+En un lugar de la Mancha, de quien en la corte
+estaba un hombre que venía y le había dicho que no se le quedaba
+que fuese a casa de su casa. Y los otros que le miraban, los
+escuderos dellos, y, todos los que no tenían de ser más de su vida, y
+el uno de los dos de su casa; que era uno de los otros que en él no
+habían tenido, y los dos por las dos que los habían sucedido. Y, en esto,
+no había más que de la calle, y aun antes que don Quijote había venido
+en lugar de la venta, porque, en lo cual se le había visto, no por
+menos que se pudiera entrar en casa sin ella.
+
+Quedó Sancho
