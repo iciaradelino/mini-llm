@@ -25,9 +25,21 @@
 # Rows go to results/final_runs.csv, NOT results/runs.csv (these are not timing
 # experiments). Checkpoints go to checkpoints/ (git-ignored, ~56 MB each).
 #
+# Optional settings (environment variables; the defaults reproduce job 46786):
+#   FINAL_STEPS              length of the final run (default 3000)
+#   N_LAYER, N_HEAD, N_EMBD  model size (default 6, 6, 384 = the 13.87M baseline)
+#   ONLY_FINAL=1             skip the 50- and 500-step runs
+#   TEMPERATURE, TOP_K       sampling settings (default 0.8, 200; job 46786's tuning
+#                            found 0.6 / 40 best, see slurm/logs/samples_tuning.txt)
+# A non-default model size adds a tag to the labels, e.g. final_L8E512_steps3000.
+#
 # Submit from the repo root:
 #   sbatch slurm/job_final_sample.sbatch
 #   sbatch --export=ALL,FINAL_STEPS=2000 slurm/job_final_sample.sbatch   # other length
+#   # bigger model (~29M params), same 3000 steps and dropout as the baseline run,
+#   # so its val loss compares directly with job 46786 (4.03):
+#   sbatch --export=ALL,N_LAYER=8,N_HEAD=8,N_EMBD=512,ONLY_FINAL=1,TEMPERATURE=0.6,TOP_K=40 \
+#       slurm/job_final_sample.sbatch
 # Samples are in slurm/logs/job_final_<jobid>.out and slurm/logs/samples_<jobid>.txt
 
 set -uo pipefail
@@ -45,6 +57,16 @@ export OMP_NUM_THREADS=${SLURM_CPUS_PER_TASK:-8}
 
 SEED=1337
 FINAL_STEPS=${FINAL_STEPS:-3000}
+N_LAYER=${N_LAYER:-6}
+N_HEAD=${N_HEAD:-6}
+N_EMBD=${N_EMBD:-384}
+ONLY_FINAL=${ONLY_FINAL:-0}
+TEMPERATURE=${TEMPERATURE:-0.8}
+TOP_K=${TOP_K:-200}
+MODEL_ARGS=(--n_layer "$N_LAYER" --n_head "$N_HEAD" --n_embd "$N_EMBD")
+TAG=""
+[ "$N_LAYER/$N_HEAD/$N_EMBD" != "6/6/384" ] && TAG="L${N_LAYER}E${N_EMBD}_"
+echo "Model: $N_LAYER layers, $N_HEAD heads, width $N_EMBD | final run: $FINAL_STEPS steps | sampling: T $TEMPERATURE, top_k $TOP_K"
 JOBID=${SLURM_JOB_ID:-local}
 SAMPLES=slurm/logs/samples_${JOBID}.txt
 # Prompts for the demo; edit freely. The first is the opening of Don Quijote, which IS
@@ -60,7 +82,7 @@ train() {   # train <steps> <label> <extra args...>
   local steps="$1" label="$2"; shift 2
   echo; echo "=== [TRAIN] $label: $steps steps | $(date '+%F %T') ==="
   torch-python src/train.py --device cuda --precision bf16 --seed "$SEED" \
-      --data_dir data/tokenized --max_steps "$steps" \
+      --data_dir data/tokenized --max_steps "$steps" "${MODEL_ARGS[@]}" \
       --job final --experiment "$label" --runs_csv results/final_runs.csv \
       --save_checkpoint "checkpoints/${label}.pt" "$@"
 }
@@ -71,24 +93,27 @@ sample() {  # sample <label>
   for prompt in "${PROMPTS[@]}"; do
     torch-python src/sample.py --checkpoint "checkpoints/${label}.pt" --device cuda \
         --prompt "$prompt" --num_samples 2 --max_new_tokens 120 \
-        --temperature 0.8 --top_k 200 --seed "$SEED" | tee -a "$SAMPLES"
+        --temperature "$TEMPERATURE" --top_k "$TOP_K" --seed "$SEED" | tee -a "$SAMPLES"
   done
 }
 
 FAILED=0
-train 50  final_steps50  --warmup_steps 10 --eval_interval 50 --timing_warmup 5 || FAILED=$((FAILED+1))
-sample final_steps50 || FAILED=$((FAILED+1))
+if [ "$ONLY_FINAL" != "1" ]; then
+  train 50  "final_${TAG}steps50"  --warmup_steps 10 --eval_interval 50 --timing_warmup 5 || FAILED=$((FAILED+1))
+  sample "final_${TAG}steps50" || FAILED=$((FAILED+1))
 
-train 500 final_steps500 --eval_interval 100 || FAILED=$((FAILED+1))
-sample final_steps500 || FAILED=$((FAILED+1))
+  train 500 "final_${TAG}steps500" --eval_interval 100 || FAILED=$((FAILED+1))
+  sample "final_${TAG}steps500" || FAILED=$((FAILED+1))
+fi
 
-train "$FINAL_STEPS" "final_steps${FINAL_STEPS}" --dropout 0.1 --eval_interval 250 \
+FINAL="final_${TAG}steps${FINAL_STEPS}"
+train "$FINAL_STEPS" "$FINAL" --dropout 0.1 --eval_interval 250 \
     --checkpoint_interval 500 || FAILED=$((FAILED+1))
-sample "final_steps${FINAL_STEPS}" || FAILED=$((FAILED+1))
+sample "$FINAL" || FAILED=$((FAILED+1))
 
 # Greedy decoding (temperature 0) on the final model: deterministic, good for a slide
-echo; echo "=== [SAMPLE] final_steps${FINAL_STEPS}, greedy ===" | tee -a "$SAMPLES"
-torch-python src/sample.py --checkpoint "checkpoints/final_steps${FINAL_STEPS}.pt" --device cuda \
+echo; echo "=== [SAMPLE] $FINAL, greedy ===" | tee -a "$SAMPLES"
+torch-python src/sample.py --checkpoint "checkpoints/${FINAL}.pt" --device cuda \
     --num_samples 1 --max_new_tokens 120 --temperature 0 | tee -a "$SAMPLES"
 
 echo "=================================================="
