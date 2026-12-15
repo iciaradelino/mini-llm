@@ -79,3 +79,18 @@ operations are really only about 30 % of the bf16 step or less.
 
 *(to be filled in after the measurements, below this line, without editing the
 sections above)*
+
+### Not measured
+
+This measurement was not run, so the prediction above is neither confirmed nor
+refuted. The job (`slurm/job_opt_compile_bf16.sbatch`, Slurm job 46954) was submitted
+on 2026-12-15 and stayed pending: both GPUs of haskell, the only node with the RTX 6000
+Ada that the prediction and the bf16 baseline of Job A refer to, were allocated to
+other users (`AllocTRES` showed `gres/gpu=2` of 2, with `AllocMem` at about half of
+`RealMemory`, so memory was not the limit). Slurm estimated a start on 2026-12-18,
+after the project deadline, and running on another GPU model would not be comparable
+with the baseline. The job was cancelled before it started.
+
+The prediction is kept as written. The question stays open: whether `torch.compile`
+gains more in bf16 than the 0.86 % measured in fp32. The script is ready to run
+unchanged if a GPU becomes available.
