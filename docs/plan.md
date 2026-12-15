@@ -31,13 +31,13 @@ deliverables before **Session 29**.
 - [x] 12. One optimization with predicted effect; before/after on same workload; apply correctness rule — `torch.compile`, job 32275 on the current corpus (first run 28862 on the old corpus): prediction refuted (0.86 % faster instead of 10–30 %), all 6 runs `valid = yes`; `docs/optimization.md`
 
 ## Phase 5 — Final model and analysis
-- [ ] 13. Long run (1–3 h) with best config; samples from "En un lugar de la Mancha" — checkpoints (`--save_checkpoint`) and `src/sample.py` ready
+- [x] 13. Final model with best config; samples from "En un lugar de la Mancha" — `slurm/job_final_sample.sbatch`: job 46786 (13.87M, 50/500/3,000 steps, val loss 4.03; minutes, not hours, since bf16 on one Blackwell takes 13.9 ms/step), sampling settings compared (T 0.6 / top-k 40 best), job 46804 (29.5M, val loss 3.92, 1.58× step time); `docs/text_generation.md`
 - [x] 14. Analysis script: medians, speedup, efficiency, all plots — `src/summarize_results.py` → `results/summary.md`, `results/plots/` (jobs A–E and opt 32275; `gpu_scaling_comm.png` splits the step into compute and exposed communication)
 
 ## Phase 6 — Deliverables (before Session 29)
 - [ ] 15. Technical report (5–7 pages, nine sections, technology matrix)
 - [ ] 16. EuroHPC scale-up plan (1–2 pages, Leonardo/LUMI, node-hours)
-- [ ] 17. REPRODUCE.md complete; all logs and raw CSV committed — sections 0–5 and job index up to date (jobs A–E, opt); section 6 (final model) and the final tag remain
+- [ ] 17. REPRODUCE.md complete; all logs and raw CSV committed — sections 0–5 and job index up to date (jobs A–E, opt); section 6 (final model) done; the final tag remains
 - [x] 18. Presentation (5 slides, 5 minutes) — progress presentation given on 2026-11-24
 
 ## Risks and fallbacks

@@ -260,9 +260,38 @@ left out of the timing tables.
 
 ## 6. Final model and samples
 
+The experiment jobs never save checkpoints (no I/O inside timed runs), so the demo
+model is trained again in its own job, with checkpoints kept, and `src/sample.py`
+generates text from it. Same seed and data, so the 500-step model is the
+benchmarked one (val loss 4.9253, identical to the Job B bf16 runs). Full results
+and observations: `docs/text_generation.md`.
+
 ```bash
-# TODO
+# Baseline model, 50 / 500 / 3,000 steps + samples (job 46786)
+sbatch slurm/job_final_sample.sbatch
+
+# Bigger model (8 layers, 8 heads, width 512 = 29.5M), 3,000 steps only (job 46804)
+sbatch --export=ALL,N_LAYER=8,N_HEAD=8,N_EMBD=512,ONLY_FINAL=1,TEMPERATURE=0.6,TOP_K=40 \
+    slurm/job_final_sample.sbatch
+
+# Sampling settings comparison on the saved 3,000-step model (no training)
+module load pytorch/2.8.0
+srun -p cpu --cpus-per-task=4 --mem=8G --time=00:15:00 bash -c '
+for T in 0.5 0.6 0.7; do
+  for P in "—¿Qué quiere usted? —dijo" "La noche era" "En un lugar de la Mancha"; do
+    torch-python src/sample.py --checkpoint checkpoints/final_steps3000.pt \
+      --prompt "$P" --temperature $T --top_k 40 \
+      --num_samples 3 --max_new_tokens 150 --seed 7
+  done
+done' | tee slurm/logs/samples_tuning.txt
 ```
+
+| Resources | Runtime | Outputs |
+|-----------|---------|---------|
+| gpu, 1 GPU (any model), 8 cores, 32 GB, 30 min limit | ~2.5 min (job 46786), ~2 min (job 46804) | `slurm/logs/job_final_<jobid>.out`, `slurm/logs/samples_<jobid>.txt`, one row per training run in `results/final_runs.csv` (not `results/runs.csv`); checkpoints in `checkpoints/` (git-ignored) |
+
+Check: the log ends with `failed steps: 0`, and the validation loss of each run
+falls at every evaluation (`grep "VAL loss" slurm/logs/job_final_<jobid>.out`).
 
 ## Job log index
 
@@ -302,3 +331,5 @@ Every submitted job (job ID, script, dates, outcome). Raw logs are in `slurm/log
 | 32366 | `slurm/job_B_julia_1gpu.sbatch` | julia | 2026-11-18 19:06 | completed, 2 min; RTX PRO 6000 Blackwell; 6 runs, 0 failed; fp32 37.8 ms/step, bf16 13.6 ms/step; same loss as job A |
 | 32368 | `slurm/job_C_haskell_2gpu.sbatch` | haskell | 2026-11-18 19:23 | completed, 4 min; 2 × RTX 6000 Ada, DDP; 7 runs, 0 failed; 41.5 ms/step (1.9× vs 1 GPU), 2.7 ms exposed communication; P2P off falls back to SHM with no slowdown; NCCL 2.27.3 |
 | 37281 | `slurm/job_D_crossnode.sbatch` | fortran + julia | 2026-11-25 00:33 | completed, ~3 min; 2 × RTX PRO 6000 Blackwell on two nodes, DDP; 3 fp32 runs, 0 failed; NCCL used TCP sockets (`NET/Socket`, no InfiniBand); ~30 ms exposed communication, 42–53 ms/step vs 37.8 ms on 1 GPU (job 32366), so cross-node is slower than a single GPU; probe log `slurm/logs/job_D_37281_nccl_probe.log` |
+| 46786 | `slurm/job_final_sample.sbatch` | fortran | 2026-12-15 15:52 | completed, 2.5 min; 1 × RTX PRO 6000 Blackwell, bf16; demo model trained 3 times with checkpoints: 50 / 500 / 3,000 steps, val loss 6.53 / 4.93 / 4.03 (500 steps identical to job B bf16); text samples in `slurm/logs/samples_46786.txt`; sampling settings compared afterwards with `srun` on the cpu partition (`slurm/logs/samples_tuning.txt`), T 0.6 / top-k 40 best |
+| 46804 | `slurm/job_final_sample.sbatch` (`N_LAYER=8,N_HEAD=8,N_EMBD=512,ONLY_FINAL=1`) | fortran | 2026-12-15 17:12 | completed, 1.5 min; bigger model (29.5M parameters), 3,000 steps: val loss 3.917 vs 4.033 for the 13.87M model, 21.9 vs 13.9 ms/step (1.58× for 2.13× the parameters); `docs/text_generation.md` |
