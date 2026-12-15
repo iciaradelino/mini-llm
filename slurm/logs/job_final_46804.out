@@ -1,0 +1,482 @@
+==================================================
+Job ID: 46804 | Node: fortran | Start: Tue Dec 15 05:12:48 PM CET 2026
+Commit: a4d39ad
+==================================================
+name, memory.total [MiB], driver_version
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.126.09
+Model: 8 layers, 8 heads, width 512 | final run: 3000 steps | sampling: T 0.6, top_k 40
+
+=== [TRAIN] final_L8E512_steps3000: 3000 steps | 2026-12-15 17:12:48 ===
+[INFO] params 29.50M (29.37M excl. positions) | device cuda:0 | world 1 (no DDP) | bf16 | data train.bin | batch 64 (per rank 64 = micro 64 x accum 1) | seq 256 | seed 1337
+step     1 | loss 9.1228 | lr 6.00e-06 | 814 ms/step
+step    10 | loss 8.0495 | lr 6.00e-05 | 102 ms/step
+step    20 | loss 7.6271 | lr 1.20e-04 | 62 ms/step
+step    30 | loss 7.1387 | lr 1.80e-04 | 49 ms/step
+step    40 | loss 6.6535 | lr 2.40e-04 | 43 ms/step
+step    50 | loss 6.6338 | lr 3.00e-04 | 39 ms/step
+step    60 | loss 6.4883 | lr 3.60e-04 | 36 ms/step
+step    70 | loss 6.3071 | lr 4.20e-04 | 34 ms/step
+step    80 | loss 6.1235 | lr 4.80e-04 | 33 ms/step
+step    90 | loss 5.9770 | lr 5.40e-04 | 32 ms/step
+step   100 | loss 5.8341 | lr 6.00e-04 | 31 ms/step
+step   110 | loss 5.7908 | lr 6.00e-04 | 30 ms/step
+step   120 | loss 5.7889 | lr 6.00e-04 | 29 ms/step
+step   130 | loss 5.6195 | lr 6.00e-04 | 29 ms/step
+step   140 | loss 5.6743 | lr 6.00e-04 | 28 ms/step
+step   150 | loss 5.6487 | lr 6.00e-04 | 28 ms/step
+step   160 | loss 5.4857 | lr 5.99e-04 | 28 ms/step
+step   170 | loss 5.4555 | lr 5.99e-04 | 27 ms/step
+step   180 | loss 5.4205 | lr 5.99e-04 | 27 ms/step
+step   190 | loss 5.3960 | lr 5.99e-04 | 27 ms/step
+step   200 | loss 5.3592 | lr 5.98e-04 | 27 ms/step
+step   210 | loss 5.3754 | lr 5.98e-04 | 27 ms/step
+step   220 | loss 5.3448 | lr 5.98e-04 | 26 ms/step
+step   230 | loss 5.2796 | lr 5.97e-04 | 26 ms/step
+step   240 | loss 5.1764 | lr 5.97e-04 | 26 ms/step
+step   250 | loss 5.1258 | lr 5.96e-04 | 26 ms/step
+step   250 | VAL loss 5.2444
+step   260 | loss 5.2142 | lr 5.96e-04 | 26 ms/step
+step   270 | loss 5.1920 | lr 5.95e-04 | 26 ms/step
+step   280 | loss 5.1032 | lr 5.95e-04 | 26 ms/step
+step   290 | loss 5.0620 | lr 5.94e-04 | 26 ms/step
+step   300 | loss 5.0707 | lr 5.94e-04 | 26 ms/step
+step   310 | loss 5.0977 | lr 5.93e-04 | 26 ms/step
+step   320 | loss 4.9764 | lr 5.92e-04 | 26 ms/step
+step   330 | loss 4.9198 | lr 5.92e-04 | 26 ms/step
+step   340 | loss 4.9060 | lr 5.91e-04 | 26 ms/step
+step   350 | loss 4.9658 | lr 5.90e-04 | 25 ms/step
+step   360 | loss 4.8338 | lr 5.89e-04 | 25 ms/step
+step   370 | loss 4.8207 | lr 5.89e-04 | 25 ms/step
+step   380 | loss 4.8309 | lr 5.88e-04 | 25 ms/step
+step   390 | loss 4.8000 | lr 5.87e-04 | 25 ms/step
+step   400 | loss 4.7560 | lr 5.86e-04 | 25 ms/step
+step   410 | loss 4.6517 | lr 5.85e-04 | 25 ms/step
+step   420 | loss 4.7235 | lr 5.84e-04 | 25 ms/step
+step   430 | loss 4.7097 | lr 5.83e-04 | 25 ms/step
+step   440 | loss 4.7292 | lr 5.82e-04 | 25 ms/step
+step   450 | loss 4.6798 | lr 5.81e-04 | 25 ms/step
+step   460 | loss 4.7021 | lr 5.80e-04 | 25 ms/step
+step   470 | loss 4.7094 | lr 5.79e-04 | 25 ms/step
+step   480 | loss 4.6607 | lr 5.78e-04 | 25 ms/step
+step   490 | loss 4.4811 | lr 5.76e-04 | 25 ms/step
+step   500 | loss 4.4997 | lr 5.75e-04 | 24 ms/step
+step   500 | VAL loss 4.6908  <- step 500
+step   510 | loss 4.6758 | lr 5.74e-04 | 26 ms/step
+step   520 | loss 4.5503 | lr 5.73e-04 | 26 ms/step
+step   530 | loss 4.5960 | lr 5.71e-04 | 26 ms/step
+step   540 | loss 4.6060 | lr 5.70e-04 | 26 ms/step
+step   550 | loss 4.5598 | lr 5.69e-04 | 26 ms/step
+step   560 | loss 4.4131 | lr 5.67e-04 | 26 ms/step
+step   570 | loss 4.5324 | lr 5.66e-04 | 25 ms/step
+step   580 | loss 4.4798 | lr 5.64e-04 | 25 ms/step
+step   590 | loss 4.4920 | lr 5.63e-04 | 25 ms/step
+step   600 | loss 4.5881 | lr 5.62e-04 | 25 ms/step
+step   610 | loss 4.4172 | lr 5.60e-04 | 25 ms/step
+step   620 | loss 4.4265 | lr 5.58e-04 | 25 ms/step
+step   630 | loss 4.4735 | lr 5.57e-04 | 25 ms/step
+step   640 | loss 4.3835 | lr 5.55e-04 | 25 ms/step
+step   650 | loss 4.3594 | lr 5.54e-04 | 25 ms/step
+step   660 | loss 4.3501 | lr 5.52e-04 | 25 ms/step
+step   670 | loss 4.3955 | lr 5.50e-04 | 25 ms/step
+step   680 | loss 4.4537 | lr 5.49e-04 | 25 ms/step
+step   690 | loss 4.2865 | lr 5.47e-04 | 25 ms/step
+step   700 | loss 4.3924 | lr 5.45e-04 | 25 ms/step
+step   710 | loss 4.4232 | lr 5.43e-04 | 25 ms/step
+step   720 | loss 4.2288 | lr 5.42e-04 | 25 ms/step
+step   730 | loss 4.3112 | lr 5.40e-04 | 25 ms/step
+step   740 | loss 4.3631 | lr 5.38e-04 | 25 ms/step
+step   750 | loss 4.4515 | lr 5.36e-04 | 25 ms/step
+step   750 | VAL loss 4.4267
+step   760 | loss 4.3802 | lr 5.34e-04 | 25 ms/step
+step   770 | loss 4.2933 | lr 5.32e-04 | 25 ms/step
+step   780 | loss 4.3706 | lr 5.30e-04 | 25 ms/step
+step   790 | loss 4.3501 | lr 5.28e-04 | 25 ms/step
+step   800 | loss 4.3038 | lr 5.26e-04 | 25 ms/step
+step   810 | loss 4.2967 | lr 5.24e-04 | 25 ms/step
+step   820 | loss 4.2629 | lr 5.22e-04 | 25 ms/step
+step   830 | loss 4.2134 | lr 5.20e-04 | 25 ms/step
+step   840 | loss 4.2498 | lr 5.18e-04 | 25 ms/step
+step   850 | loss 4.1387 | lr 5.16e-04 | 25 ms/step
+step   860 | loss 4.2288 | lr 5.14e-04 | 24 ms/step
+step   870 | loss 4.1789 | lr 5.12e-04 | 24 ms/step
+step   880 | loss 4.2195 | lr 5.09e-04 | 24 ms/step
+step   890 | loss 4.1995 | lr 5.07e-04 | 24 ms/step
+step   900 | loss 4.2236 | lr 5.05e-04 | 24 ms/step
+step   910 | loss 4.2539 | lr 5.03e-04 | 24 ms/step
+step   920 | loss 4.1993 | lr 5.01e-04 | 24 ms/step
+step   930 | loss 4.1813 | lr 4.98e-04 | 24 ms/step
+step   940 | loss 4.1924 | lr 4.96e-04 | 24 ms/step
+step   950 | loss 4.2537 | lr 4.94e-04 | 24 ms/step
+step   960 | loss 4.1015 | lr 4.91e-04 | 24 ms/step
+step   970 | loss 4.1268 | lr 4.89e-04 | 24 ms/step
+step   980 | loss 4.1090 | lr 4.87e-04 | 24 ms/step
+step   990 | loss 4.1454 | lr 4.84e-04 | 24 ms/step
+step  1000 | loss 4.1369 | lr 4.82e-04 | 24 ms/step
+step  1000 | VAL loss 4.3192
+step  1010 | loss 4.1236 | lr 4.79e-04 | 25 ms/step
+step  1020 | loss 4.1323 | lr 4.77e-04 | 25 ms/step
+step  1030 | loss 4.1652 | lr 4.74e-04 | 25 ms/step
+step  1040 | loss 4.1272 | lr 4.72e-04 | 25 ms/step
+step  1050 | loss 4.0449 | lr 4.69e-04 | 25 ms/step
+step  1060 | loss 4.1498 | lr 4.67e-04 | 25 ms/step
+step  1070 | loss 4.0844 | lr 4.64e-04 | 25 ms/step
+step  1080 | loss 4.0947 | lr 4.62e-04 | 25 ms/step
+step  1090 | loss 4.0817 | lr 4.59e-04 | 25 ms/step
+step  1100 | loss 4.0981 | lr 4.57e-04 | 24 ms/step
+step  1110 | loss 4.0598 | lr 4.54e-04 | 24 ms/step
+step  1120 | loss 4.0675 | lr 4.52e-04 | 24 ms/step
+step  1130 | loss 4.0984 | lr 4.49e-04 | 24 ms/step
+step  1140 | loss 4.0327 | lr 4.46e-04 | 24 ms/step
+step  1150 | loss 4.0504 | lr 4.44e-04 | 24 ms/step
+step  1160 | loss 4.0722 | lr 4.41e-04 | 24 ms/step
+step  1170 | loss 4.0598 | lr 4.38e-04 | 24 ms/step
+step  1180 | loss 4.0789 | lr 4.36e-04 | 24 ms/step
+step  1190 | loss 4.0465 | lr 4.33e-04 | 24 ms/step
+step  1200 | loss 3.9312 | lr 4.30e-04 | 24 ms/step
+step  1210 | loss 4.0303 | lr 4.27e-04 | 24 ms/step
+step  1220 | loss 4.1023 | lr 4.25e-04 | 24 ms/step
+step  1230 | loss 4.0616 | lr 4.22e-04 | 24 ms/step
+step  1240 | loss 4.0012 | lr 4.19e-04 | 24 ms/step
+step  1250 | loss 4.0248 | lr 4.16e-04 | 24 ms/step
+step  1250 | VAL loss 4.2142
+step  1260 | loss 3.8991 | lr 4.14e-04 | 24 ms/step
+step  1270 | loss 4.0615 | lr 4.11e-04 | 24 ms/step
+step  1280 | loss 3.8724 | lr 4.08e-04 | 24 ms/step
+step  1290 | loss 4.0458 | lr 4.05e-04 | 24 ms/step
+step  1300 | loss 3.9534 | lr 4.03e-04 | 24 ms/step
+step  1310 | loss 3.9968 | lr 4.00e-04 | 24 ms/step
+step  1320 | loss 3.9993 | lr 3.97e-04 | 24 ms/step
+step  1330 | loss 3.9561 | lr 3.94e-04 | 24 ms/step
+step  1340 | loss 4.0287 | lr 3.91e-04 | 24 ms/step
+step  1350 | loss 3.9838 | lr 3.88e-04 | 24 ms/step
+step  1360 | loss 3.9732 | lr 3.85e-04 | 24 ms/step
+step  1370 | loss 4.0103 | lr 3.83e-04 | 24 ms/step
+step  1380 | loss 3.9451 | lr 3.80e-04 | 24 ms/step
+step  1390 | loss 4.0132 | lr 3.77e-04 | 24 ms/step
+step  1400 | loss 3.8924 | lr 3.74e-04 | 24 ms/step
+step  1410 | loss 3.8808 | lr 3.71e-04 | 24 ms/step
+step  1420 | loss 3.9529 | lr 3.68e-04 | 24 ms/step
+step  1430 | loss 3.8842 | lr 3.65e-04 | 24 ms/step
+step  1440 | loss 3.8996 | lr 3.62e-04 | 24 ms/step
+step  1450 | loss 3.9397 | lr 3.59e-04 | 24 ms/step
+step  1460 | loss 3.8862 | lr 3.57e-04 | 24 ms/step
+step  1470 | loss 3.9622 | lr 3.54e-04 | 24 ms/step
+step  1480 | loss 3.8694 | lr 3.51e-04 | 24 ms/step
+step  1490 | loss 3.9587 | lr 3.48e-04 | 24 ms/step
+step  1500 | loss 3.9116 | lr 3.45e-04 | 24 ms/step
+step  1500 | VAL loss 4.1265
+step  1510 | loss 3.9050 | lr 3.42e-04 | 24 ms/step
+step  1520 | loss 3.9384 | lr 3.39e-04 | 24 ms/step
+step  1530 | loss 3.8402 | lr 3.36e-04 | 24 ms/step
+step  1540 | loss 3.9398 | lr 3.33e-04 | 24 ms/step
+step  1550 | loss 3.9913 | lr 3.30e-04 | 24 ms/step
+step  1560 | loss 3.8679 | lr 3.27e-04 | 24 ms/step
+step  1570 | loss 3.8544 | lr 3.24e-04 | 24 ms/step
+step  1580 | loss 3.8725 | lr 3.22e-04 | 24 ms/step
+step  1590 | loss 3.8811 | lr 3.19e-04 | 24 ms/step
+step  1600 | loss 3.9172 | lr 3.16e-04 | 24 ms/step
+step  1610 | loss 3.8293 | lr 3.13e-04 | 24 ms/step
+step  1620 | loss 3.7654 | lr 3.10e-04 | 24 ms/step
+step  1630 | loss 3.9294 | lr 3.07e-04 | 24 ms/step
+step  1640 | loss 3.8256 | lr 3.04e-04 | 24 ms/step
+step  1650 | loss 3.8751 | lr 3.01e-04 | 24 ms/step
+step  1660 | loss 3.8246 | lr 2.98e-04 | 24 ms/step
+step  1670 | loss 3.9166 | lr 2.95e-04 | 24 ms/step
+step  1680 | loss 3.8459 | lr 2.92e-04 | 24 ms/step
+step  1690 | loss 3.8922 | lr 2.89e-04 | 24 ms/step
+step  1700 | loss 3.8588 | lr 2.87e-04 | 24 ms/step
+step  1710 | loss 3.7512 | lr 2.84e-04 | 24 ms/step
+step  1720 | loss 3.9015 | lr 2.81e-04 | 24 ms/step
+step  1730 | loss 3.8158 | lr 2.78e-04 | 24 ms/step
+step  1740 | loss 3.8191 | lr 2.75e-04 | 24 ms/step
+step  1750 | loss 3.7163 | lr 2.72e-04 | 24 ms/step
+step  1750 | VAL loss 4.0726
+step  1760 | loss 3.8517 | lr 2.69e-04 | 24 ms/step
+step  1770 | loss 3.7797 | lr 2.67e-04 | 24 ms/step
+step  1780 | loss 3.8789 | lr 2.64e-04 | 24 ms/step
+step  1790 | loss 3.8121 | lr 2.61e-04 | 24 ms/step
+step  1800 | loss 3.7663 | lr 2.58e-04 | 24 ms/step
+step  1810 | loss 3.8672 | lr 2.55e-04 | 24 ms/step
+step  1820 | loss 3.6997 | lr 2.52e-04 | 24 ms/step
+step  1830 | loss 3.8102 | lr 2.50e-04 | 24 ms/step
+step  1840 | loss 3.8124 | lr 2.47e-04 | 24 ms/step
+step  1850 | loss 3.8513 | lr 2.44e-04 | 24 ms/step
+step  1860 | loss 3.7859 | lr 2.41e-04 | 24 ms/step
+step  1870 | loss 3.7761 | lr 2.39e-04 | 24 ms/step
+step  1880 | loss 3.8929 | lr 2.36e-04 | 24 ms/step
+step  1890 | loss 3.7119 | lr 2.33e-04 | 24 ms/step
+step  1900 | loss 3.7945 | lr 2.30e-04 | 24 ms/step
+step  1910 | loss 3.7482 | lr 2.28e-04 | 24 ms/step
+step  1920 | loss 3.8519 | lr 2.25e-04 | 24 ms/step
+step  1930 | loss 3.8533 | lr 2.22e-04 | 24 ms/step
+step  1940 | loss 3.7836 | lr 2.20e-04 | 24 ms/step
+step  1950 | loss 3.7472 | lr 2.17e-04 | 24 ms/step
+step  1960 | loss 3.7717 | lr 2.14e-04 | 24 ms/step
+step  1970 | loss 3.7764 | lr 2.12e-04 | 24 ms/step
+step  1980 | loss 3.7627 | lr 2.09e-04 | 24 ms/step
+step  1990 | loss 3.7554 | lr 2.06e-04 | 24 ms/step
+step  2000 | loss 3.7178 | lr 2.04e-04 | 24 ms/step
+step  2000 | VAL loss 4.0154
+step  2010 | loss 3.7350 | lr 2.01e-04 | 24 ms/step
+step  2020 | loss 3.8123 | lr 1.99e-04 | 24 ms/step
+step  2030 | loss 3.7512 | lr 1.96e-04 | 24 ms/step
+step  2040 | loss 3.6961 | lr 1.94e-04 | 24 ms/step
+step  2050 | loss 3.7396 | lr 1.91e-04 | 24 ms/step
+step  2060 | loss 3.7604 | lr 1.89e-04 | 24 ms/step
+step  2070 | loss 3.6550 | lr 1.86e-04 | 24 ms/step
+step  2080 | loss 3.7374 | lr 1.84e-04 | 24 ms/step
+step  2090 | loss 3.8163 | lr 1.81e-04 | 24 ms/step
+step  2100 | loss 3.7035 | lr 1.79e-04 | 24 ms/step
+step  2110 | loss 3.7500 | lr 1.76e-04 | 24 ms/step
+step  2120 | loss 3.7577 | lr 1.74e-04 | 24 ms/step
+step  2130 | loss 3.7489 | lr 1.72e-04 | 24 ms/step
+step  2140 | loss 3.7079 | lr 1.69e-04 | 24 ms/step
+step  2150 | loss 3.7152 | lr 1.67e-04 | 24 ms/step
+step  2160 | loss 3.6776 | lr 1.65e-04 | 24 ms/step
+step  2170 | loss 3.7156 | lr 1.62e-04 | 24 ms/step
+step  2180 | loss 3.8263 | lr 1.60e-04 | 24 ms/step
+step  2190 | loss 3.7051 | lr 1.58e-04 | 24 ms/step
+step  2200 | loss 3.6778 | lr 1.55e-04 | 24 ms/step
+step  2210 | loss 3.5709 | lr 1.53e-04 | 24 ms/step
+step  2220 | loss 3.7311 | lr 1.51e-04 | 24 ms/step
+step  2230 | loss 3.5877 | lr 1.49e-04 | 24 ms/step
+step  2240 | loss 3.6295 | lr 1.47e-04 | 24 ms/step
+step  2250 | loss 3.7211 | lr 1.45e-04 | 24 ms/step
+step  2250 | VAL loss 3.9831
+step  2260 | loss 3.7247 | lr 1.42e-04 | 24 ms/step
+step  2270 | loss 3.6801 | lr 1.40e-04 | 24 ms/step
+step  2280 | loss 3.7261 | lr 1.38e-04 | 24 ms/step
+step  2290 | loss 3.6865 | lr 1.36e-04 | 24 ms/step
+step  2300 | loss 3.7334 | lr 1.34e-04 | 24 ms/step
+step  2310 | loss 3.5929 | lr 1.32e-04 | 24 ms/step
+step  2320 | loss 3.6899 | lr 1.30e-04 | 24 ms/step
+step  2330 | loss 3.6117 | lr 1.28e-04 | 24 ms/step
+step  2340 | loss 3.6232 | lr 1.26e-04 | 24 ms/step
+step  2350 | loss 3.7151 | lr 1.24e-04 | 24 ms/step
+step  2360 | loss 3.6086 | lr 1.23e-04 | 24 ms/step
+step  2370 | loss 3.7947 | lr 1.21e-04 | 24 ms/step
+step  2380 | loss 3.5818 | lr 1.19e-04 | 24 ms/step
+step  2390 | loss 3.6701 | lr 1.17e-04 | 24 ms/step
+step  2400 | loss 3.5877 | lr 1.15e-04 | 24 ms/step
+step  2410 | loss 3.6777 | lr 1.13e-04 | 24 ms/step
+step  2420 | loss 3.6914 | lr 1.12e-04 | 24 ms/step
+step  2430 | loss 3.7180 | lr 1.10e-04 | 24 ms/step
+step  2440 | loss 3.6605 | lr 1.08e-04 | 24 ms/step
+step  2450 | loss 3.6766 | lr 1.07e-04 | 24 ms/step
+step  2460 | loss 3.6039 | lr 1.05e-04 | 24 ms/step
+step  2470 | loss 3.6688 | lr 1.03e-04 | 24 ms/step
+step  2480 | loss 3.6094 | lr 1.02e-04 | 24 ms/step
+step  2490 | loss 3.7508 | lr 1.00e-04 | 24 ms/step
+step  2500 | loss 3.5825 | lr 9.88e-05 | 24 ms/step
+step  2500 | VAL loss 3.9526
+step  2510 | loss 3.6863 | lr 9.73e-05 | 24 ms/step
+step  2520 | loss 3.7049 | lr 9.58e-05 | 24 ms/step
+step  2530 | loss 3.5578 | lr 9.44e-05 | 24 ms/step
+step  2540 | loss 3.6285 | lr 9.30e-05 | 24 ms/step
+step  2550 | loss 3.6780 | lr 9.16e-05 | 24 ms/step
+step  2560 | loss 3.6421 | lr 9.02e-05 | 24 ms/step
+step  2570 | loss 3.6592 | lr 8.89e-05 | 24 ms/step
+step  2580 | loss 3.6427 | lr 8.76e-05 | 24 ms/step
+step  2590 | loss 3.7336 | lr 8.63e-05 | 24 ms/step
+step  2600 | loss 3.5907 | lr 8.51e-05 | 24 ms/step
+step  2610 | loss 3.5883 | lr 8.39e-05 | 24 ms/step
+step  2620 | loss 3.5460 | lr 8.27e-05 | 24 ms/step
+step  2630 | loss 3.5665 | lr 8.15e-05 | 24 ms/step
+step  2640 | loss 3.5318 | lr 8.04e-05 | 24 ms/step
+step  2650 | loss 3.6379 | lr 7.93e-05 | 24 ms/step
+step  2660 | loss 3.6554 | lr 7.82e-05 | 24 ms/step
+step  2670 | loss 3.5411 | lr 7.72e-05 | 24 ms/step
+step  2680 | loss 3.6130 | lr 7.62e-05 | 24 ms/step
+step  2690 | loss 3.6435 | lr 7.52e-05 | 24 ms/step
+step  2700 | loss 3.6732 | lr 7.42e-05 | 24 ms/step
+step  2710 | loss 3.7056 | lr 7.33e-05 | 24 ms/step
+step  2720 | loss 3.6681 | lr 7.24e-05 | 24 ms/step
+step  2730 | loss 3.6788 | lr 7.16e-05 | 24 ms/step
+step  2740 | loss 3.6270 | lr 7.07e-05 | 24 ms/step
+step  2750 | loss 3.6233 | lr 6.99e-05 | 24 ms/step
+step  2750 | VAL loss 3.9282
+step  2760 | loss 3.6553 | lr 6.91e-05 | 24 ms/step
+step  2770 | loss 3.5915 | lr 6.84e-05 | 24 ms/step
+step  2780 | loss 3.6408 | lr 6.77e-05 | 24 ms/step
+step  2790 | loss 3.5466 | lr 6.70e-05 | 24 ms/step
+step  2800 | loss 3.6460 | lr 6.64e-05 | 24 ms/step
+step  2810 | loss 3.6682 | lr 6.58e-05 | 24 ms/step
+step  2820 | loss 3.6098 | lr 6.52e-05 | 24 ms/step
+step  2830 | loss 3.6300 | lr 6.46e-05 | 24 ms/step
+step  2840 | loss 3.5330 | lr 6.41e-05 | 24 ms/step
+step  2850 | loss 3.6435 | lr 6.36e-05 | 24 ms/step
+step  2860 | loss 3.6592 | lr 6.31e-05 | 24 ms/step
+step  2870 | loss 3.5461 | lr 6.27e-05 | 24 ms/step
+step  2880 | loss 3.6436 | lr 6.23e-05 | 24 ms/step
+step  2890 | loss 3.6280 | lr 6.19e-05 | 24 ms/step
+step  2900 | loss 3.6319 | lr 6.16e-05 | 24 ms/step
+step  2910 | loss 3.5809 | lr 6.13e-05 | 24 ms/step
+step  2920 | loss 3.6931 | lr 6.10e-05 | 24 ms/step
+step  2930 | loss 3.6457 | lr 6.08e-05 | 24 ms/step
+step  2940 | loss 3.5319 | lr 6.06e-05 | 24 ms/step
+step  2950 | loss 3.6745 | lr 6.04e-05 | 24 ms/step
+step  2960 | loss 3.6116 | lr 6.03e-05 | 24 ms/step
+step  2970 | loss 3.5339 | lr 6.02e-05 | 24 ms/step
+step  2980 | loss 3.6305 | lr 6.01e-05 | 24 ms/step
+step  2990 | loss 3.5518 | lr 6.00e-05 | 24 ms/step
+step  3000 | loss 3.6348 | lr 6.00e-05 | 24 ms/step
+step  3000 | VAL loss 3.9168
+[INFO] saved checkpoint to checkpoints/final_L8E512_steps3000.pt
+SUMMARY {"n_params": 29499904, "steps": 3000, "seed": 1337, "precision": "bf16", "global_batch": 64, "seq_len": 256, "device": "cuda:0", "data": "train.bin", "world_size": 1, "backend": null, "first_train_loss": 9.122795104980469, "final_train_loss": 3.6347622871398926, "val_loss_500": 4.69078106880188, "final_val_loss": 3.9168010115623475, "timing_ms": {"data": 0.4580463282763958, "fwd_bwd": 20.112695172429085, "optim": 1.3352250680327415, "step": 21.927185356616974}, "timed_steps": 2980, "comm": {"fwd_bwd_sync_ms": 0.0, "fwd_bwd_nosync_ms": 0.0, "comm_ms": 0.0}, "wall_s": 71.53}
+[INFO] appended run to results/final_runs.csv
+
+=== [SAMPLE] final_L8E512_steps3000 ===
+[INFO] checkpoint step 3000, val loss 3.917 | temperature 0.6 | top_k 40 | seed 1337
+
+---------------- sample 1 ----------------
+En un lugar de la Mancha, que ya no se entiende de la Mancha, y
+no se le puede ser el bachiller Sansón Carrasco.
+
+— Yo creo —respondió don Quijote—, pero yo creo que, como yo sé, soy el
+de la Trifaldi, no soy yo, sino don Quijote de la Mancha, de la Mancha,
+que de la Mancha no se puede ser más que más de lo que él dice.
+
+— ¿Cómo? —respondió Sancho— que no se lo digo, por lo menos, de lo que
+que yo quisiese, señor, no sé si
+
+---------------- sample 2 ----------------
+En un lugar de la Mancha
+    y en un tiempo de una dama
+    de una de las dos damas
+    le dijo: «¡Hola! ¡Santo cielo!
+    ¡Madre de Dios! ¡Madre de Dios!
+    ¡Oh, si es que no lo ha de decir!
+    ¡No, no, no! ¡Y tan necio no!
+    ¡Oh! ¡Dios mío, de mí!
+    ¡Qué triste soy!
+
+      ¡Ramiro! ¡Oh, Dios mío!
+    ¡Oh, qué bien mío!
+    ¡Qué bien
+[INFO] checkpoint step 3000, val loss 3.917 | temperature 0.6 | top_k 40 | seed 1337
+
+---------------- sample 1 ----------------
+La noche era
+el mejor día, y no era hora que no se había de salir, que ya no se
+había puesto en casa. Pero se habían enterado de que era un
+hombre que no se había ocurrido.
+
+«Derecho días, ya se había dicho, sin saber por qué». Se había
+despertado, y se le había metido con ella, y se le había figurado que
+le tenía que matarle. «No, no, no... no, no... no, no, no... no...
+que yo no me lo había figurado... ¿
+
+---------------- sample 2 ----------------
+La noche era
+la de las diez y media. Las tres niñas de la tarde eran las del
+_Goethe_, que habían ido a pasar por las calles de la iglesia.
+
+--No señor, no señora, no hay más que una hora.
+
+--¿Qué?
+
+--Pues si no, no me acuerdo...
+
+--No quiero.
+
+--No, señor.
+
+--¿Cómo?
+
+--No, que no lo he dicho.
+
+--¡No hay más que eso!
+
+--Como si lo dijera...
+
+--Pues qué es
+[INFO] checkpoint step 3000, val loss 3.917 | temperature 0.6 | top_k 40 | seed 1337
+
+---------------- sample 1 ----------------
+—¿Qué quiere usted? —dijo don Alejandro—, y no puedo
+recordarme.
+
+—Sí, pero...
+
+—¿Y usted?
+
+—¿Pero no?
+
+—Lo sé.
+
+—¡Sí, sí! Y sin embargo, ¿qué?
+
+—¡Pues qué! ¡Pues qué sé yo!
+
+—No, no, no sé...
+
+—¿Y por qué?
+
+—Pero es lo que yo digo.
+
+—Y ¿qué?
+
+—No, no, no me da nada, yo no lo sé.
+
+—Pues si
+
+---------------- sample 2 ----------------
+—¿Qué quiere usted? —dijo doña Leonor—, pero yo soy
+demasiado de usted.
+
+—Sí, señora, bien; pero a mí me lo digo, y a mí no me parece nada.
+
+—Y no me acuerdo de todo eso, porque me parece que no me lo
+pregunta.
+
+—No, no me explico a usted tan mal.
+
+—Cierto, sí, sí, de todo.
+
+—Pensé...
+
+—¿Y qué?
+
+—Que no está usted satisfecho de todo, y lo que usted me
+pague es que
+
+=== [SAMPLE] final_L8E512_steps3000, greedy ===
+[INFO] checkpoint step 3000, val loss 3.917 | temperature 0.0 | top_k 200 | seed 1337
+
+---------------- sample 1 ----------------
+En un lugar de la Mancha,
+  Que no hay más que decir,
+  Que no hay más que decir.
+
+_Otav._
+
+  ¿Qué es esto?
+
+_Otav._
+
+               ¿Qué es esto?
+
+_Otav._
+
+  ¿Qué es esto?
+
+_Tomé._
+
+                   ¿Qué es esto?
+
+_Tomé._
+
+  ¿Qué es esto?
+
+_Tomé._
+
+               ¿Qué es esto?
+
+_Tomé._
+
+  ¿Qué es esto?
+
+_Tomé._
+==================================================
+Job final finished: Tue Dec 15 05:14:25 PM CET 2026 | failed steps: 0 | samples: slurm/logs/samples_46804.txt
+==================================================

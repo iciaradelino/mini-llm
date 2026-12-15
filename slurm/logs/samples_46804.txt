@@ -1,0 +1,151 @@
+=== [SAMPLE] final_L8E512_steps3000 ===
+[INFO] checkpoint step 3000, val loss 3.917 | temperature 0.6 | top_k 40 | seed 1337
+
+---------------- sample 1 ----------------
+En un lugar de la Mancha, que ya no se entiende de la Mancha, y
+no se le puede ser el bachiller Sansón Carrasco.
+
+— Yo creo —respondió don Quijote—, pero yo creo que, como yo sé, soy el
+de la Trifaldi, no soy yo, sino don Quijote de la Mancha, de la Mancha,
+que de la Mancha no se puede ser más que más de lo que él dice.
+
+— ¿Cómo? —respondió Sancho— que no se lo digo, por lo menos, de lo que
+que yo quisiese, señor, no sé si
+
+---------------- sample 2 ----------------
+En un lugar de la Mancha
+    y en un tiempo de una dama
+    de una de las dos damas
+    le dijo: «¡Hola! ¡Santo cielo!
+    ¡Madre de Dios! ¡Madre de Dios!
+    ¡Oh, si es que no lo ha de decir!
+    ¡No, no, no! ¡Y tan necio no!
+    ¡Oh! ¡Dios mío, de mí!
+    ¡Qué triste soy!
+
+      ¡Ramiro! ¡Oh, Dios mío!
+    ¡Oh, qué bien mío!
+    ¡Qué bien
+[INFO] checkpoint step 3000, val loss 3.917 | temperature 0.6 | top_k 40 | seed 1337
+
+---------------- sample 1 ----------------
+La noche era
+el mejor día, y no era hora que no se había de salir, que ya no se
+había puesto en casa. Pero se habían enterado de que era un
+hombre que no se había ocurrido.
+
+«Derecho días, ya se había dicho, sin saber por qué». Se había
+despertado, y se le había metido con ella, y se le había figurado que
+le tenía que matarle. «No, no, no... no, no... no, no, no... no...
+que yo no me lo había figurado... ¿
+
+---------------- sample 2 ----------------
+La noche era
+la de las diez y media. Las tres niñas de la tarde eran las del
+_Goethe_, que habían ido a pasar por las calles de la iglesia.
+
+--No señor, no señora, no hay más que una hora.
+
+--¿Qué?
+
+--Pues si no, no me acuerdo...
+
+--No quiero.
+
+--No, señor.
+
+--¿Cómo?
+
+--No, que no lo he dicho.
+
+--¡No hay más que eso!
+
+--Como si lo dijera...
+
+--Pues qué es
+[INFO] checkpoint step 3000, val loss 3.917 | temperature 0.6 | top_k 40 | seed 1337
+
+---------------- sample 1 ----------------
+—¿Qué quiere usted? —dijo don Alejandro—, y no puedo
+recordarme.
+
+—Sí, pero...
+
+—¿Y usted?
+
+—¿Pero no?
+
+—Lo sé.
+
+—¡Sí, sí! Y sin embargo, ¿qué?
+
+—¡Pues qué! ¡Pues qué sé yo!
+
+—No, no, no sé...
+
+—¿Y por qué?
+
+—Pero es lo que yo digo.
+
+—Y ¿qué?
+
+—No, no, no me da nada, yo no lo sé.
+
+—Pues si
+
+---------------- sample 2 ----------------
+—¿Qué quiere usted? —dijo doña Leonor—, pero yo soy
+demasiado de usted.
+
+—Sí, señora, bien; pero a mí me lo digo, y a mí no me parece nada.
+
+—Y no me acuerdo de todo eso, porque me parece que no me lo
+pregunta.
+
+—No, no me explico a usted tan mal.
+
+—Cierto, sí, sí, de todo.
+
+—Pensé...
+
+—¿Y qué?
+
+—Que no está usted satisfecho de todo, y lo que usted me
+pague es que
+=== [SAMPLE] final_L8E512_steps3000, greedy ===
+[INFO] checkpoint step 3000, val loss 3.917 | temperature 0.0 | top_k 200 | seed 1337
+
+---------------- sample 1 ----------------
+En un lugar de la Mancha,
+  Que no hay más que decir,
+  Que no hay más que decir.
+
+_Otav._
+
+  ¿Qué es esto?
+
+_Otav._
+
+               ¿Qué es esto?
+
+_Otav._
+
+  ¿Qué es esto?
+
+_Tomé._
+
+                   ¿Qué es esto?
+
+_Tomé._
+
+  ¿Qué es esto?
+
+_Tomé._
+
+               ¿Qué es esto?
+
+_Tomé._
+
+  ¿Qué es esto?
+
+_Tomé._
