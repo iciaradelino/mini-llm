@@ -27,7 +27,7 @@ deliverables before **Session 29**.
 - [x] Job E — CPU thread sweep (= step 10) — job 31986
 
 ## Phase 4 — Bottleneck and optimization
-- [ ] 11. Analyse profiler output (A, C); save table/screenshot to `results/profiles/` — Job A operator table committed; Job C profile table not committed yet; written analysis pending
+- [x] 11. Analyse profiler output (A, C); save table/screenshot to `results/profiles/` — operator tables of Job A and Job C committed; analysis in `docs/profiling.md`
 - [x] 12. One optimization with predicted effect; before/after on same workload; apply correctness rule — `torch.compile`, job 32275 on the current corpus (first run 28862 on the old corpus): prediction refuted (0.86 % faster instead of 10–30 %), all 6 runs `valid = yes`; `docs/optimization.md`
 
 ## Phase 5 — Final model and analysis

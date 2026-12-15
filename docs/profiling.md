@@ -63,8 +63,54 @@ profiler was read, and it is kept as written.
 
 ## Job C: two RTX 6000 Ada, DDP (job 32368)
 
-Pending. The profiler ran (`ddp2_profile_fp32`, P2P disabled, 50 steps) and wrote
-`C_ddp2_profile_fp32_20261118-192540_ops.txt` on the cluster, but the table has not been
-committed. The question to answer with it is how the all-reduce (NCCL) kernels overlap
-with the backward pass: the run measured 2.8 ms of communication not hidden behind
-computation (`comm_ms`, `slurm/logs/job_C_32368.out`).
+Source: `results/profiles/C_ddp2_profile_fp32_20261118-192540_ops.txt`. The profiled run is
+`ddp2_profile_fp32`: 2 GPUs on haskell, fp32, `NCCL_P2P_DISABLE=1` (NCCL goes through shared
+memory), global batch 64 = 32 sequences per GPU, 5 steps recorded on rank 0. Total GPU kernel
+time over the 5 steps: 197.8 ms (39.6 ms per step; the profiled run's step median was
+41.0 ms, with profiler overhead).
+
+| Part of the step (rank 0) | GPU time (5 steps) | Per step | Share |
+|---|---|---|---|
+| Matrix multiplication (`aten::mm`) | 122.9 ms | 24.6 ms | 62.1 % |
+| Gradient all-reduce (`ncclDevKernel_AllReduce_Sum_f32_RING_LL`) | 18.0 ms | 3.6 ms | 9.1 % |
+| Attention (`_efficient_attention` forward 4.8 ms + backward 10.9 ms) | 15.7 ms | 3.1 ms | 7.9 % |
+| Small operations in the top 30 (see below) | 27.6 ms | 5.5 ms | 14.0 % |
+| Operators below the top 30 | 13.6 ms | 2.7 ms | 6.9 % |
+
+The small operations in the top 30: `log_softmax` forward + backward 8.2 ms (4.2 %), AdamW step
+5.6 ms (2.8 %), layer norm backward 5.4 ms (2.7 %), GELU backward 5.1 ms (2.6 %), `copy_` 3.2 ms
+(1.6 %).
+
+### What this shows
+
+1. **The step is still compute-bound on matrix multiplication.** `aten::mm` is 62 % of the GPU
+   time and uses the same CUDA-core `sgemm` kernels as on one GPU (no tensor cores in fp32).
+   Per step it takes 24.6 ms against 53.7 ms in Job A, 46 %: each GPU processes half of the
+   batch, so a little under half of the time is what the split predicts.
+2. **Communication is a small part of the GPU time.** The all-reduce kernels take 3.6 ms per
+   step, 9.1 % of the kernel time. NCCL uses a ring algorithm with the low-latency protocol
+   (`RING_LL`). This agrees with the 96 % scaling efficiency in `results/summary.md`.
+3. **Most of the communication is not hidden behind the backward pass.** The run measured
+   2.8 ms per step of exposed communication (`comm_ms`, the `no_sync()` comparison), against
+   3.6 ms of all-reduce kernel time in the profile: roughly three quarters of it is exposed and
+   about 0.8 ms overlaps with computation. This is an estimate from two different
+   measurements, and the kernel time includes any time a rank waits for the other. The profile
+   gives durations, not when the kernels run, so it cannot say *why* so little overlaps. A
+   plausible but untested reason is that the backward pass of this small model is short
+   (about 25 ms) and the last gradient bucket can only be sent when it ends. The timeline
+   (`.pt.trace.json`, not committed) would show it directly.
+4. **The optimizer step does not shrink with two GPUs.** AdamW takes 1.1 ms per step here and
+   1.2 ms in Job A, because every rank updates all the parameters. It is a small fixed cost
+   that the split does not reduce.
+
+### Limits
+
+- Only the P2P-disabled configuration was profiled (the setting the module help requires on
+  haskell). The runs with P2P on are as fast (41.8 ms against 41.5 ms in `results/summary.md`)
+  but have no profile.
+- Five steps on rank 0 of one run, with no repeat. Rank 1 was not recorded. The timings include
+  profiler overhead, so only the shares are used.
+- Only the top 30 operators are listed. The table shows 15 all-reduce kernel launches (3 per
+  step) for 20 all-reduce calls (4 per step); the fourth call is probably the small loss
+  average, whose kernel is not in the top 30. The profile does not label them.
+- fp32 only. The bf16 step was not profiled in Job C.
