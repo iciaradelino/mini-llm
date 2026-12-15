@@ -244,7 +244,7 @@ Consequences for the experiment plan:
 | `OMP_NUM_THREADS` | `$SLURM_CPUS_PER_TASK` (halved per rank for 2-process CPU DDP) | all training scripts |
 | `TOKENIZERS_PARALLELISM` | `true` | `slurm/tokenize.sbatch` |
 | `RAYON_NUM_THREADS` | `$SLURM_CPUS_PER_TASK` | `slurm/tokenize.sbatch` |
-| `NCCL_P2P_DISABLE` | `1` only in the P2P-off runs of job C; unset otherwise (`nccl_p2p_disable` column). Since the October maintenance this is no longer a workaround on haskell: with P2P, GPU-to-GPU bandwidth is 26 GB/s versus 0.45 GB/s without, so no other job may set it | job C |
+| `NCCL_P2P_DISABLE` | `1` only in the P2P-off runs of job C; unset otherwise (`nccl_p2p_disable` column). The `pytorch/2.8.0` module help says it is required for multi-GPU on haskell (`env/cluster.md`); job C (32368) measured both settings and found no difference: 41.5 ms/step with P2P off (NCCL uses shared memory) vs 41.8 ms with P2P on. An earlier note here quoted 26 GB/s vs 0.45 GB/s of raw GPU-to-GPU bandwidth; for this model's 55 MB all-reduce that gap does not show in the step time | job C |
 
 ## 6. Branches and pull requests
 
